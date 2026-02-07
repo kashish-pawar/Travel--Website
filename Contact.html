@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Contact.css">
+</head>
+
+<body>
+    <div class="navbar-bg">
+        <nav class="navbar">
+
+            <!-- LEFT: Logo -->
+            <div class="logo">
+                <i class='bx bxs-plane-alt'></i>
+                <span>Wanderly</span>
+            </div>
+
+            <!-- CENTER: Nav Links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Destination.html">Destinations</a></li>
+                <li><a href="Pakages.html">Packages</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+
+            <!-- RIGHT: Actions -->
+            <div class="nav-actions">
+                <i class="bx bx-dots-vertical-rounded menu-toggle" onclick="toggleActionMenu()"></i>
+
+                <div class="action-dropdown">
+                    <a href="#" class="login" onclick="openLogin()">Login</a>
+                    <a href="#" class="cta">Explore Now</a>
+                </div>
+            </div>
+
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch With Us</h1>
+            <p>Have questions about your next adventure? Our travel experts are here to help you plan the perfect
+                getaway. Reach out to us anytime.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="contact-content">
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h2 class="section-title">Contact Information</h2>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Our Office</h4>
+                        <p>123 Travel Street, Adventure City, AC 12345</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Phone Number</h4>
+                        <p>+1 (555) 123-4567</p>
+                        <p>+1 (555) 987-6543 (Emergency)</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Email Address</h4>
+                        <p>info@wanderlusttravels.com</p>
+                        <p>support@wanderlusttravels.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Working Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                        <p>Saturday - Sunday: 10:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 30px; color: #2a5c82; font-size: 20px;">Follow Our Adventures</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2 class="section-title">Send Us a Message</h2>
+                <p style="margin-bottom: 25px; color: #666;">Fill out the form below and one of our travel specialists
+                    will contact you within 24 hours.</p>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email address"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" class="form-control" required>
+                            <option value="" disabled selected>Select a subject</option>
+                            <option value="booking">New Booking Inquiry</option>
+                            <option value="existing">Existing Booking</option>
+                            <option value="custom">Custom Travel Package</option>
+                            <option value="group">Group Travel</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" class="form-control"
+                            placeholder="Tell us about your travel plans, questions, or concerns..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <p>Find quick answers to common questions about our services</p>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How far in advance should I book my travel package?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We recommend booking at least 3-6 months in advance for peak season travel and popular
+                            destinations. For luxury packages and custom itineraries, booking 6-12 months ahead ensures
+                            the best availability and pricing. Last-minute bookings are also possible for selected
+                            destinations, subject to availability.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your cancellation and refund policy?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our cancellation policy varies by package. Most packages offer full refunds up to 60 days
+                            before departure, with partial refunds available up to 30 days prior. We highly recommend
+                            purchasing travel insurance for added protection. For specific details, please refer to your
+                            booking confirmation or contact our support team.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer travel insurance?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we partner with leading travel insurance providers to offer comprehensive coverage
+                            options. Insurance can be added during the booking process or purchased separately. Coverage
+                            typically includes trip cancellation, medical emergencies, lost luggage, and travel delays.
+                            Our travel consultants can help you choose the best plan for your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can you customize travel packages?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We specialize in creating custom travel experiences. Our travel experts will work
+                            with you to design a personalized itinerary based on your preferences, budget, and travel
+                            style. Whether it's adding special experiences, adjusting accommodations, or creating a
+                            completely bespoke journey, we're here to make your dream vacation a reality.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What safety measures do you have in place?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Your safety is our top priority. We work only with trusted partners who maintain high safety
+                            standards. All our packages include 24/7 emergency support, local guides trained in safety
+                            protocols, and vetted accommodations. We also provide comprehensive travel advisories and
+                            assistance with any travel restrictions or requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <div class="map-container">
+            <h2 class="section-title">Find Our Office</h2>
+            <p style="margin-bottom: 25px; color: #666; max-width: 700px;">Our headquarters is located in the heart of
+                Adventure City. Feel free to visit us during business hours.</p>
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Wanderly Travels</h3>
+                    <p style="max-width: 300px;">Creating unforgettable travel experiences since 2005.
+                        We specialize in curated adventures that connect you
+                        with the world's most beautiful destinations.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="Destination.html">Destinations</a></li>
+                        <li><a href="Pakages.html">Pakages</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> 123 Travel Street,
+                            Adventure City</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> info@wanderlusttravels.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Wanderlust Travels. All rights reserved. | Designed for travel enthusiasts around the
+                    world.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGIN MODAL -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-box">
+
+            <span class="close-btn" onclick="closeLogin()">✕</span>
+
+            <h2>Welcome Back</h2>
+            <p>Login to continue your luxury journey</p>
+
+            <form>
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+
+                <button type="submit">Login</button>
+
+                <span class="extra">Don't have an account? <a href="#">Sign up</a></span>
+            </form>
+
+        </div>
+    </div>
+
+
+    <!-- Leaflet JS for Map -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="Contact.js"></script>
+</body>
+
+</html>

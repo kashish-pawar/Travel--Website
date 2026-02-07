@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Packages</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Pakages.css">
+</head>
+
+<body>
+    <div class="navbar-bg">
+        <nav class="navbar">
+
+            <!-- LEFT: Logo -->
+            <div class="logo">
+                <i class='bx bxs-plane-alt'></i>
+                <span>Wanderly</span>
+            </div>
+
+            <!-- CENTER: Nav Links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Destination.html">Destinations</a></li>
+                <li><a href="Pakages.html">Packages</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+
+            <!-- RIGHT: Actions -->
+            <div class="nav-actions">
+                <i class="bx bx-dots-vertical-rounded menu-toggle" onclick="toggleActionMenu()"></i>
+
+                <div class="action-dropdown">
+                    <a href="#" class="login" onclick="openLogin()">Login</a>
+                    <a href="#" class="cta">Explore Now</a>
+                </div>
+            </div>
+
+        </nav>
+    </div>
+
+    <!-- Luxury Hero Section -->
+    <section class="packages-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>Exclusive Luxury Travel Packages</h1>
+        </div>
+    </section>
+
+    <!-- Features Section - UPDATED FOR MOBILE 2×2 GRID -->
+    <section class="features-section">
+        <div class="container">
+            <h2>Our Signature Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>VIP Treatment</h3>
+                    <p>Priority check-in, private transfers, and exclusive access throughout your journey.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Personal Concierge</h3>
+                    <p>24/7 dedicated concierge service to cater to your every need and preference.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Gourmet Dining</h3>
+                    <p>Michelin-starred restaurants and private chef experiences included in select packages.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Wellness Retreats</h3>
+                    <p>World-class spa treatments and wellness activities tailored to your preferences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Filter with Sliding Tabs -->
+    <div class="container">
+        <div class="packages-filter">
+            <h2>Curated Luxury Experiences</h2>
+            <div class="filter-tabs-container">
+                <!-- Left Scroll Button (Desktop only) -->
+                <button class="scroll-btn left" onclick="scrollTabs('left')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <!-- Tabs with Scroll Container -->
+                <div class="filter-tabs-scroll">
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All Packages</button>
+                        <button class="filter-tab" data-filter="luxury">Luxury Escapes</button>
+                        <button class="filter-tab" data-filter="premium">Premium Adventures</button>
+                        <button class="filter-tab" data-filter="exclusive">Exclusive Retreats</button>
+                    </div>
+                </div>
+                
+                <!-- Right Scroll Button (Desktop only) -->
+                <button class="scroll-btn right" onclick="scrollTabs('right')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Luxury Packages Grid -->
+        <div class="packages-grid" id="packagesGrid">
+            <!-- Packages will be loaded here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Why Choose Us Section - FULL WIDTH WITH 2×2 GRID -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Our Luxury Packages</h2>
+            <p>We redefine luxury travel with attention to detail, exclusive access, and personalized service that goes beyond expectations.</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Fully Insured</h3>
+                    <p>Comprehensive travel insurance with premium coverage for peace of mind.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>Global Network</h3>
+                    <p>Access to exclusive venues and experiences through our global partnerships.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Expert Guides</h3>
+                    <p>Local experts and knowledgeable guides for authentic cultural experiences.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Bespoke Itineraries</h3>
+                    <p>Custom-designed journeys tailored to your specific interests and preferences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <div class="container">
+        <section class="testimonials-section">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The luxury safari package in Kenya was beyond incredible. Every detail was meticulously
+                        planned, from the private game drives to the gourmet bush dinners under the stars."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sarah Johnson">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>New York, USA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Our overwater bungalow in the Maldives was a dream come true. The personal butler service made
+                        us feel like royalty throughout our stay."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Singapore</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The private yacht tour of the Greek Islands was the highlight of our anniversary celebration.
+                        Exceptional service and attention to detail throughout."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emma Rodriguez">
+                        </div>
+                        <div class="author-info">
+                            <h4>Emma Rodriguez</h4>
+                            <p>Madrid, Spain</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Wanderly Travels</h3>
+                    <p style="max-width: 300px;">Creating unforgettable travel experiences since 2005.
+            We specialize in curated adventures that connect you
+            with the world's most beautiful destinations.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Popular Packages</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Maldives Overwater Escape</a></li>
+                        <li><a href="#">Swiss Alpine Retreat</a></li>
+                        <li><a href="#">Tokyo Luxury Experience</a></li>
+                        <li><a href="#">Santorini Private Villa</a></li>
+                        <li><a href="#">African Safari Adventure</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Luxury Concierge</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> 1 Luxury Avenue, Monaco
+                        </li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> +1 (888) LUX-TRAVEL</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> concierge@wanderlyluxe.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Wanderly Luxe Travel. All rights reserved. | Crafting exceptional journeys for the
+                    world's most discerning travelers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+  <div class="login-box">
+
+    <span class="close-btn" onclick="closeLogin()">✕</span>
+
+    <h2>Welcome Back</h2>
+    <p>Login to continue your luxury journey</p>
+
+    <form>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+
+      <button type="submit">Login</button>
+
+      <span class="extra">Don't have an account? <a href="#">Sign up</a></span>
+    </form>
+
+  </div>
+</div>
+
+
+    <script src="Pakages.js"></script>
+</body>
+
+</html>

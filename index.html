@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel</title>
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="navbar-bg">
+    <nav class="navbar">
+
+      <!-- LEFT: Logo -->
+      <div class="logo">
+        <i class='bx bxs-plane-alt'></i>
+        <span>Wanderly</span>
+      </div>
+
+      <!-- CENTER: Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Destination.html">Destinations</a></li>
+        <li><a href="Pakages.html">Packages</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+
+      <!-- RIGHT: Actions -->
+      <div class="nav-actions">
+        <i class="bx bx-dots-vertical-rounded menu-toggle" onclick="toggleActionMenu()"></i>
+
+        <div class="action-dropdown">
+          <a href="#" class="login" onclick="openLogin()">Login</a>
+          <a href="#" class="cta">Explore Now</a>
+        </div>
+      </div>
+
+    </nav>
+  </div>
+  <!-- hero section  -->
+  <section class="hero">
+    <div class="slider">
+
+      <div class="slide active"
+        style="background-image: url('images/beach.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <h1>Discover The World</h1>
+          <p>Explore breathtaking destinations with premium travel experiences.</p>
+          <a href="#" class="btn">Explore Now</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/river.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <h1>Adventure Awaits</h1>
+          <p>Make unforgettable memories across mountains & oceans.</p>
+          <a href="#" class="btn">View Trips</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/road.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <h1>Luxury & Comfort</h1>
+          <p>Travel in style with hand-crafted premium packages.</p>
+          <a href="#" class="btn">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <section class="destinations">
+    <div class="section-header">
+      <h2>Trending Destinations</h2>
+      <p>Handpicked places loved by travelers around the world</p>
+    </div>
+
+    <div class="destination-grid">
+
+      <div class="destination-card">
+        <img src="images/taver.jpg" alt="Paris">
+        <div class="card-content">
+          <h3>Paris, France</h3>
+          <p>The city of love, art, fashion, and iconic landmarks.</p>
+        </div>
+      </div>
+
+      <div class="destination-card">
+        <img src="images/mountain.jpg" alt="Bali">
+        <div class="card-content">
+          <h3>Bali, Indonesia</h3>
+          <p>Tropical paradise with beaches, temples, and culture.</p>
+        </div>
+      </div>
+
+      <div class="destination-card">
+        <img src="images/london.jpg" alt="Dubai">
+        <div class="card-content">
+          <h3>Dubai, UAE</h3>
+          <p>Luxury lifestyle, skyscrapers, and desert adventures.</p>
+        </div>
+      </div>
+
+      <div class="destination-card">
+        <img src="images/taj.jpg" alt="Switzerland">
+        <div class="card-content">
+          <h3>Switzerland</h3>
+          <p>Snowy mountains, scenic trains, and peaceful lakes.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="about-container">
+
+      <!-- Images -->
+      <div class="about-images">
+        <img src="images/about.jpg" class="img-main" alt="Travel">
+        <img src="images/about1.jpg" class="img-overlay" alt="Beach">
+      </div>
+
+      <!-- Content -->
+      <div class="about-content">
+        <span class="tag">About Us</span>
+        <h2>Your Trusted Travel Partner</h2>
+        <p>
+          We craft unforgettable journeys that blend luxury, comfort, and adventure.
+          With years of experience in the travel industry, our mission is to deliver
+          personalized travel experiences that go beyond destinations.
+        </p>
+        <p>
+          From exotic beaches to iconic cities and hidden gems, every trip is designed
+          with attention to detail, premium service, and passion for exploration.
+        </p>
+        <a href="#" class="about-btn">Learn More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="hotels">
+    <div class="section-header">
+      <h2>Recommended Hotels</h2>
+      <p>Luxury stays designed for comfort & elegance</p>
+    </div>
+
+    <div class="hotel-grid">
+
+      <!-- Card 1 -->
+      <div class="hotel-card" data-rating="4.5">
+        <div class="img-box">
+          <img src="images/hotel1.jpg" alt="Oceanview Resort">
+          <div class="hover-overlay">
+            <a href="#">Book Now</a>
+          </div>
+        </div>
+
+        <div class="hotel-info">
+          <h3>Oceanview Resort <span class="rating"><i class="fas fa-star"></i> 4.5</span></h3>
+          <span>Maldives</span>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+
+          <div class="amenities">
+            <i class="bx bx-wifi"></i>
+            <i class="bx bx-water"></i>
+            <i class="bx bx-spa"></i>
+            <i class="bx bx-swim"></i>
+          </div>
+
+          <p class="price">$180 / night</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="hotel-card" data-rating="5">
+        <div class="img-box">
+          <img src="images/hotel2.jpg" alt="Skyline Palace">
+          <div class="hover-overlay">
+            <a href="#">Book Now</a>
+          </div>
+        </div>
+
+        <div class="hotel-info">
+          <h3>Skyline Palace <span class="rating"><i class="fas fa-star"></i> 5.0</span></h3>
+          <span>Dubai</span>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <div class="amenities">
+            <i class="bx bx-wifi"></i>
+            <i class="bx bx-water"></i>
+            <i class="bx bx-spa"></i>
+            <i class="bx bx-dumbbell"></i>
+          </div>
+
+          <p class="price">$240 / night</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="hotel-card" data-rating="4">
+        <div class="img-box">
+          <img src="images/hotel4.jpg" alt="Mountain Retreat">
+          <div class="hover-overlay">
+            <a href="#">Book Now</a>
+          </div>
+        </div>
+
+        <div class="hotel-info">
+          <h3>Mountain Retreat <span class="rating"><i class="fas fa-star"></i> 4.0</span></h3>
+          <span>Switzerland</span>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="far fa-star"></i>
+          </div>
+
+          <div class="amenities">
+            <i class="bx bx-wifi"></i>
+            <i class="bx bx-fire"></i>
+            <i class="bx bx-spa"></i>
+            <i class="bx bx-skiing"></i>
+          </div>
+
+          <p class="price">$160 / night</p>
+        </div>
+      </div>
+
+      <!-- Card 4 - NEW -->
+      <div class="hotel-card" data-rating="4.8">
+        <div class="img-box">
+          <img src="images/hotel3.jpg" alt="Beach Paradise">
+          <div class="hover-overlay">
+            <a href="#">Book Now</a>
+          </div>
+        </div>
+
+        <div class="hotel-info">
+          <h3>Beach Paradise <span class="rating"><i class="fas fa-star"></i> 4.8</span></h3>
+          <span>Bali, Indonesia</span>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <div class="amenities">
+            <i class="bx bx-wifi"></i>
+            <i class="bx bx-water"></i>
+            <i class="bx bx-spa"></i>
+            <i class="bx bx-camera"></i>
+          </div>
+
+          <p class="price">$210 / night</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="why-us">
+    <div class="why-container">
+
+      <!-- Left Content -->
+      <div class="why-left">
+        <h2>Why Thousands of Travelers Choose<br><span>WANDER</span> for Their Adventures</h2>
+        <p>
+          From pristine beaches to cultural hotspots, we make exploring the world
+          easier, safer, and more exciting with expertly crafted itineraries and
+          round-the-clock support.
+        </p>
+
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-facebook-f"></i>
+        </div>
+
+        <div class="stats">
+          <div class="stat-box">
+            <h3>12k+</h3>
+            <span>Happy Travelers</span>
+          </div>
+          <div class="stat-box">
+            <h3>10+</h3>
+            <span>Years Experience</span>
+          </div>
+          <div class="stat-box">
+            <h3>50+</h3>
+            <span>Destinations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div class="why-right">
+        <div class="feature-card">
+          <div class="icon">🗺️</div>
+          <div>
+            <h4>Local Expertise</h4>
+            <p>Our travel experts craft unique experiences with insider knowledge.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon">📅</div>
+          <div>
+            <h4>All-in-One Booking</h4>
+            <p>Flights, hotels, and tours booked seamlessly in one place.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon">🎧</div>
+          <div>
+            <h4>24/7 Support</h4>
+            <p>We're always here to assist you before, during, and after your trip.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-content">
+
+        <!-- About -->
+        <div class="footer-column">
+          <h3>Wanderly Travels</h3>
+          <p>
+            Creating unforgettable travel experiences since 2005.
+            We specialize in curated adventures that connect you
+            with the world's most beautiful destinations.
+          </p>
+        </div>
+
+        <!-- Destinations -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Destination.html">Destinations</a></li>
+            <li><a href="Pakages.html">Pakages</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Adventure City</li>
+            <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@wanderlusttravels.com</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        <p>© 2023 Wanderlust Travels. All rights reserved. | Designed for travel enthusiasts around the
+                    world.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+  <div class="login-box">
+
+    <span class="close-btn" onclick="closeLogin()">✕</span>
+
+    <h2>Welcome Back</h2>
+    <p>Login to continue your luxury journey</p>
+
+    <form>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+
+      <button type="submit">Login</button>
+
+      <span class="extra">Don't have an account? <a href="#">Sign up</a></span>
+    </form>
+
+  </div>
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
